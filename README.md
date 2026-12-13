@@ -1,5 +1,7 @@
 # Fallow
 
+Built at HackPerimeter 2026 by Ali Ahmed (@Mythmaster83), @Asrasarker, @RahRah101 and Al Sadik (@alsadik0).
+
 Fallow is a survival-grade kitchen and garden planner. It tracks what is in
 your pantry, uses an LLM to predict what will spoil first, and builds a
 cooking plan so nothing goes to waste. A pluggable sensor feed (location,
